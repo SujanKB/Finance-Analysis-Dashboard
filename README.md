@@ -1,5 +1,4 @@
 # Finance-Analysis-Dashboard
-# 📊 Financial Analysis Dashboard (Excel + Power BI)
 
 ## 📌 Project Overview
 
